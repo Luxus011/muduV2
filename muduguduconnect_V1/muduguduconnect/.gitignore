@@ -1,0 +1,3 @@
+# Ne propage pas les mots de passe
+node_modules/
+.env
