@@ -1,8 +1,8 @@
 const path = require('path');
 
 module.exports = {
-  'config': path.resolve('src', 'config', 'db.js'),
-  'models-path': path.resolve('src', 'database', 'models'),
-  'seeders-path': path.resolve('src', 'database', 'seeds'),
-  'migrations-path': path.resolve('src', 'database', 'migrations')
+  'config': path.resolve('backend/src', 'config', 'db.js'),
+  'models-path': path.resolve('backend/src', 'database', 'models'),
+  'seeders-path': path.resolve('backend/src', 'database', 'seeds'),
+  'migrations-path': path.resolve('backend/src', 'database', 'migrations')
 };
